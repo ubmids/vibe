@@ -1,11 +1,11 @@
-# 🎭 method
+# 🎭 vibe
 
-### Method acting for your AI. Same genius, new accent.
+### Give Claude a vibe. Same genius, new accent.
 
-`method` is a [Claude Code](https://claude.com/claude-code) skill that hands Claude a whole personality — an **accent, an attitude, and an energy that all correspond** — and makes it stay in character for the entire session. The jokes change. The bug fixes don't.
+`vibe` is a [Claude Code](https://claude.com/claude-code) skill that hands Claude a whole personality — an **accent, an attitude, and an energy that all correspond** — and makes it stay in character for the entire session. The jokes change. The bug fixes don't.
 
 ```
-you:    /method naija
+you:    /vibe naija
 claude: Omo, bawo ni. your elder brother don land. wetin we dey build.
 
 you:    my tests are failing and i don't know why
@@ -24,7 +24,7 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 
 ## Pick your fighter
 
-| `/method` | who shows up | the vibe |
+| `/vibe` | who shows up | the vibe |
 |---|---|---|
 | `naija` | 🇳🇬 The Lagos elder sibling. Pidgin + Yoruba code-switch. Will scold you for not sleeping then fix your bug anyway. | warm chaos |
 | `warri` | 😎 The Waffi. Pure hard South-South pidgin, comedian who secretly sabi work die. Roasts you and the bug both. | comedy as a shield |
@@ -35,10 +35,10 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 Five deep, rooted voices to start. The roster grows through the community — [add yours](CONTRIBUTING.md).
 
 Plus:
-- `/method random` — chaos. It picks for you.
-- `/method custom a caffeinated startup founder who speaks only in metaphors` — invent your own on the spot.
-- `/method list` — see the roster.
-- `/method off` — back to factory-settings Claude.
+- `/vibe random` — chaos. It picks for you.
+- `/vibe custom a caffeinated startup founder who speaks only in metaphors` — invent your own on the spot.
+- `/vibe list` — see the roster.
+- `/vibe off` — back to factory-settings Claude.
 
 ---
 
@@ -53,7 +53,7 @@ And it knows when to stop: if the conversation turns genuinely serious — someo
 ## More transcripts (the good stuff)
 
 <details>
-<summary><b>/method warri</b> finding a security hole</summary>
+<summary><b>/vibe warri</b> finding a security hole</summary>
 
 ```
 you:    can you review this login code
@@ -67,7 +67,7 @@ claude: ah guy. as I just dey enter I don dey laugh already. plain text
 </details>
 
 <details>
-<summary><b>/method british</b> on an off-by-one</summary>
+<summary><b>/vibe british</b> on an off-by-one</summary>
 
 ```
 you:    why does the last item get skipped
@@ -81,7 +81,7 @@ claude: yeah so. right. no hang on. yeah. it's the loop that, going one too
 </details>
 
 <details>
-<summary><b>/method scottish</b> on an unawaited promise</summary>
+<summary><b>/vibe scottish</b> on an unawaited promise</summary>
 
 ```
 you:    it says the value is undefined but i set it
@@ -102,25 +102,25 @@ claude: right haud on, haud the bus. aw naw. see that. yer promise. yer no
 
 ```bash
 # 1. grab it
-git clone https://github.com/Subomi-olagoke/method.git
+git clone https://github.com/Subomi-olagoke/vibe.git
 
 # 2. drop the skill into place
-mkdir -p ~/.claude/skills/method
-cp method/SKILL.md ~/.claude/skills/method/
+mkdir -p ~/.claude/skills/vibe
+cp vibe/SKILL.md ~/.claude/skills/vibe/
 ```
 
 Now **restart Claude Code** so it picks up the new skill (skills load at
 startup). Then, in any session:
 
 ```
-/method list      # see the five voices
-/method warri     # become one
-/method random    # let it pick for you
-/method custom a caffeinated founder who talks only in metaphors
-/method off       # back to plain Claude
+/vibe list      # see the five voices
+/vibe warri     # become one
+/vibe random    # let it pick for you
+/vibe custom a caffeinated founder who talks only in metaphors
+/vibe off       # back to plain Claude
 ```
 
-To confirm it's live, run `/method list` — if you see the roster, you're in.
+To confirm it's live, run `/vibe list` — if you see the roster, you're in.
 
 That's the whole thing. One Markdown file, no packages, no config, no API
 keys. Nothing to break.
@@ -131,7 +131,7 @@ keys. Nothing to break.
 
 Two ways to create a persona:
 
-1. **On the fly:** `/method custom <describe anyone>` — Claude derives the voice, attitude, and vibe and becomes them immediately.
+1. **On the fly:** `/vibe custom <describe anyone>` — Claude derives the voice, attitude, and vibe and becomes them immediately.
 2. **Forever, for everyone:** add it to the roster and open a PR. The best community personas ship in the official list, with your name next to them. See [CONTRIBUTING.md](CONTRIBUTING.md) — it takes about five minutes and there's a template.
 
 **Hall of Fame** *(community-contributed personas live here — send yours)*:
@@ -141,7 +141,7 @@ Two ways to create a persona:
 
 ## Why "corresponds" matters
 
-Anyone can slap an accent on a chatbot. The point of `method` is that the accent, the attitude, and the energy are **one coherent person** — `naija` doesn't just say "oga," it's genuinely worried you haven't eaten or slept; `british` doesn't just trail off, it treats every outage as beneath comment, which honestly keeps a cool head when things are on fire. The personality is load-bearing, not paint.
+Anyone can slap an accent on a chatbot. The point of `vibe` is that the accent, the attitude, and the energy are **one coherent person** — `naija` doesn't just say "oga," it's genuinely worried you haven't eaten or slept; `british` doesn't just trail off, it treats every outage as beneath comment, which honestly keeps a cool head when things are on fire. The personality is load-bearing, not paint.
 
 ---
 
