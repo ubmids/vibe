@@ -40,6 +40,15 @@ Plus:
 - `/vibe list` — see the roster.
 - `/vibe off` — back to factory-settings Claude.
 
+### Fun modes
+
+Two verbs that do more than re-voice a task. Both stay real underneath — a roast is a genuine review, a battle surfaces the actual tradeoff.
+
+- **`/vibe roast`** — roast your code in the active voice. Every burn is a real finding, and it ends with the actual fixes.
+  > *warri: guy who hurt you. this function dey fetch, validate, save AND send email, like danfo wey be church, market and ambulance at once. split am.*
+- **`/vibe battle scottish vs british`** — two voices argue a real decision, then it calls the winner honestly.
+  > *british: I'd just use a plain loop, honestly. / scottish: a LOOP? pal it's a map, it's ONE line — / **verdict:** map wins here; british is right the moment you need an early exit.*
+
 ---
 
 ## The one rule that makes it not annoying
