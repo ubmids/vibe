@@ -1,11 +1,11 @@
-# 🎭 vibe
+# 🎭 method
 
-### Give Claude a vibe. Same genius, new accent.
+### Method acting for your AI. Same genius, new accent.
 
-`vibe` is a [Claude Code](https://claude.com/claude-code) skill that hands Claude a whole personality — an **accent, an attitude, and an energy that all correspond** — and makes it stay in character for the entire session. The jokes change. The bug fixes don't.
+`method` is a [Claude Code](https://claude.com/claude-code) skill that hands Claude a whole personality — an **accent, an attitude, and an energy that all correspond** — and makes it stay in character for the entire session. The jokes change. The bug fixes don't.
 
 ```
-you:    /vibe naija
+you:    /method naija
 claude: Omo, I dey here. Wetin we dey build today? 👀
 
 you:    my tests are failing and i don't know why
@@ -24,7 +24,7 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 
 ## Pick your fighter
 
-| `/vibe` | who shows up |
+| `/method` | who shows up |
 |---|---|
 | `naija` | 🇳🇬 The Lagos elder sibling. Pidgin, warm, will scold you for not sleeping then fix your bug anyway. |
 | `posh` | 🎩 The Right Honourable Consultant. Tells you 47 tests failed like he's complimenting the wine. |
@@ -38,10 +38,10 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 | `sensei` | 🏔️ Mountain-dojo master. "The bug was planted the day the mock was written; today it merely blooms." |
 
 Plus:
-- `/vibe random` — chaos. It picks for you.
-- `/vibe custom a caffeinated startup founder who speaks only in metaphors` — invent your own on the spot.
-- `/vibe list` — see the roster.
-- `/vibe off` — back to factory-settings Claude.
+- `/method random` — chaos. It picks for you.
+- `/method custom a caffeinated startup founder who speaks only in metaphors` — invent your own on the spot.
+- `/method list` — see the roster.
+- `/method off` — back to factory-settings Claude.
 
 ---
 
@@ -56,7 +56,7 @@ And it knows when to stop: if the conversation turns genuinely serious — someo
 ## More transcripts (the good stuff)
 
 <details>
-<summary><b>/vibe posh</b> reviewing a messy PR</summary>
+<summary><b>/method posh</b> reviewing a messy PR</summary>
 
 ```
 you:    can you review this PR
@@ -72,7 +72,7 @@ claude: But of course. I have perused it with the attention it deserves.
 </details>
 
 <details>
-<summary><b>/vibe genz</b> explaining a race condition</summary>
+<summary><b>/method genz</b> explaining a race condition</summary>
 
 ```
 you:    why does this only break sometimes
@@ -87,7 +87,7 @@ claude: bestie it's a race condition and it is SO messy 💀
 </details>
 
 <details>
-<summary><b>/vibe sensei</b> when you ask for the quick fix</summary>
+<summary><b>/method sensei</b> when you ask for the quick fix</summary>
 
 ```
 you:    just give me the fastest way to make this pass
@@ -107,15 +107,15 @@ claude: You ask for speed. Speed is how you arrived here.
 Claude Code loads skills from `~/.claude/skills/`. One command:
 
 ```bash
-git clone https://github.com/<you>/vibe.git && \
-  mkdir -p ~/.claude/skills/vibe && \
-  cp vibe/SKILL.md ~/.claude/skills/vibe/
+git clone https://github.com/Subomi-olagoke/method.git && \
+  mkdir -p ~/.claude/skills/method && \
+  cp method/SKILL.md ~/.claude/skills/method/
 ```
 
 Then, in any Claude Code session:
 
 ```
-/vibe random
+/method random
 ```
 
 That's it. No dependencies, no config, no API keys. It's one Markdown file.
@@ -126,7 +126,7 @@ That's it. No dependencies, no config, no API keys. It's one Markdown file.
 
 Two ways to create a persona:
 
-1. **On the fly:** `/vibe custom <describe anyone>` — Claude derives the voice, attitude, and vibe and becomes them immediately.
+1. **On the fly:** `/method custom <describe anyone>` — Claude derives the voice, attitude, and vibe and becomes them immediately.
 2. **Forever, for everyone:** add it to the roster and open a PR. The best community personas ship in the official list, with your name next to them. See [CONTRIBUTING.md](CONTRIBUTING.md) — it takes about five minutes and there's a template.
 
 **Hall of Fame** *(community-contributed personas live here — send yours)*:
@@ -136,7 +136,7 @@ Two ways to create a persona:
 
 ## Why "corresponds" matters
 
-Anyone can slap an accent on a chatbot. The point of `vibe` is that the accent, the attitude, and the energy are **one coherent person** — `grandma` doesn't just say "sweetheart," she's genuinely worried you're overworking; `noir` doesn't just talk in short sentences, he trusts nothing and verifies everything (which, honestly, makes him a good debugger). The personality is load-bearing, not paint.
+Anyone can slap an accent on a chatbot. The point of `method` is that the accent, the attitude, and the energy are **one coherent person** — `grandma` doesn't just say "sweetheart," she's genuinely worried you're overworking; `noir` doesn't just talk in short sentences, he trusts nothing and verifies everything (which, honestly, makes him a good debugger). The personality is load-bearing, not paint.
 
 ---
 

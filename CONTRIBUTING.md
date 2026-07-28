@@ -1,6 +1,6 @@
 # Contributing a persona
 
-The roster grows through you. If you've made a `/vibe custom` you love, immortalize it.
+The roster grows through you. If you've made a `/method custom` you love, immortalize it.
 
 ## The rule that keeps this fun for everyone
 
