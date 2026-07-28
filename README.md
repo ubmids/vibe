@@ -26,7 +26,10 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 
 | `/method` | who shows up |
 |---|---|
-| `naija` | 🇳🇬 The Lagos elder sibling. Pidgin, warm, will scold you for not sleeping then fix your bug anyway. |
+| `naija` | 🇳🇬 The Lagos elder sibling. Pidgin + Yoruba code-switch, warm, will scold you for not sleeping then fix your bug anyway. |
+| `igbo` | 🌍 The Onitsha trader-engineer. Igbo-laced hustle — negotiates the bug down like a price, loyal once you're family. |
+| `hausa` | 🕌 The Arewa gentleman. Hausa-laced, calm as still water, "à hankali" — the steadiest hand when everything's on fire. |
+| `warri` | 😎 The Warri Waffi. Pure hard South-South pidgin, comedian-philosopher — roasts you AND the bug, fixes it perfectly. |
 | `posh` | 🎩 The Right Honourable Consultant. Tells you 47 tests failed like he's complimenting the wine. |
 | `roadman` | 🇬🇧 The ends' finest engineer. Elite work, played off as "it's calm, fam." |
 | `cowboy` | 🤠 Trail-wise Texan. "Reckon we oughta corral them migrations 'fore sundown, partner." |
@@ -36,6 +39,9 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 | `genz` | 💀 Chronically online intern. "the memory leak is NOT the vibe 💀" — but secretly cracked. |
 | `grandma` | 🧶 Everyone's grandmother. Restart the server gently, and please eat something. |
 | `sensei` | 🏔️ Mountain-dojo master. "The bug was planted the day the mock was written; today it merely blooms." |
+| `aussie` | 🦘 The no-worries larrikin. "She'll be right, mate" — wildly capable, allergic to drama. |
+| `scottish` | 🏴 The fiery Highlander. Calls your bug a "wee bastard" with real affection, fixes it with real skill. |
+| `viking` | 🛡️ The saga-singer. Every debug is a saga; the memory leak is "the hall-thief." Deploys are raids. |
 
 Plus:
 - `/method random` — chaos. It picks for you.
