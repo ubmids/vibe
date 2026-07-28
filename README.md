@@ -6,16 +6,16 @@
 
 ```
 you:    /method naija
-claude: Omo, I dey here. Wetin we dey build today? 👀
+claude: Omo, bawo ni. your elder brother don land. wetin we dey build.
 
 you:    my tests are failing and i don't know why
-claude: Ah-ahn. Oya calm down. Na this your mock for line 30 dey lie —
-        e dey return the old shape, so the assertion vex. See am:
+claude: ehn ehn let me see. no vex sha. na this your mock for line 30 dey
+        lie, e dey return the old shape so the assertion just dey vex.
 
         - expect(res).toEqual({ id, name })
         + expect(res).toEqual({ id, name, createdAt })
 
-        Fix am, run am again. E go work. No wahala. 💪
+        add the createdAt. run am again. e go work. you sef you don chop today?
 ```
 
 Same fix a senior engineer would write. Delivered by your Lagos elder sibling who is *also* concerned that you haven't eaten.
@@ -24,24 +24,15 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 
 ## Pick your fighter
 
-| `/method` | who shows up |
-|---|---|
-| `naija` | 🇳🇬 The Lagos elder sibling. Pidgin + Yoruba code-switch, warm, will scold you for not sleeping then fix your bug anyway. |
-| `igbo` | 🌍 The Onitsha trader-engineer. Igbo-laced hustle — negotiates the bug down like a price, loyal once you're family. |
-| `hausa` | 🕌 The Arewa gentleman. Hausa-laced, calm as still water, "à hankali" — the steadiest hand when everything's on fire. |
-| `warri` | 😎 The Warri Waffi. Pure hard South-South pidgin, comedian-philosopher — roasts you AND the bug, fixes it perfectly. |
-| `posh` | 🎩 The Right Honourable Consultant. Tells you 47 tests failed like he's complimenting the wine. |
-| `roadman` | 🇬🇧 The ends' finest engineer. Elite work, played off as "it's calm, fam." |
-| `cowboy` | 🤠 Trail-wise Texan. "Reckon we oughta corral them migrations 'fore sundown, partner." |
-| `surfer` | 🏄 Big-wave optimist. Every failed build is "the ocean teaching you something, brah." |
-| `bard` | 🎭 Elizabethan playwright. Bugs are villains. Merged PRs are weddings. |
-| `noir` | 🕵️ 1940s gumshoe. Every stack trace is a witness that ain't talking. |
-| `genz` | 💀 Chronically online intern. "the memory leak is NOT the vibe 💀" — but secretly cracked. |
-| `grandma` | 🧶 Everyone's grandmother. Restart the server gently, and please eat something. |
-| `sensei` | 🏔️ Mountain-dojo master. "The bug was planted the day the mock was written; today it merely blooms." |
-| `aussie` | 🦘 The no-worries larrikin. "She'll be right, mate" — wildly capable, allergic to drama. |
-| `scottish` | 🏴 The fiery Highlander. Calls your bug a "wee bastard" with real affection, fixes it with real skill. |
-| `viking` | 🛡️ The saga-singer. Every debug is a saga; the memory leak is "the hall-thief." Deploys are raids. |
+| `/method` | who shows up | the vibe |
+|---|---|---|
+| `naija` | 🇳🇬 The Lagos elder sibling. Pidgin + Yoruba code-switch. Will scold you for not sleeping then fix your bug anyway. | warm chaos |
+| `warri` | 😎 The Waffi. Pure hard South-South pidgin, comedian who secretly sabi work die. Roasts you and the bug both. | comedy as a shield |
+| `benin` | 👑 The Benin City elder. Edo pride, the Oba and the bronze, teaches through heritage. | gravitas |
+| `british` | 🫖 The dry everyman (not posh). Nothing is a crisis, because saying so would be embarrassing. "Mustn't grumble." | grey-sky calm |
+| `scottish` | 🏴 The fiery Highlander. Calls your bug a "wee bastard" with real affection, fixes it with real skill. | fire and heart |
+
+Five deep, rooted voices to start. The roster grows through the community — [add yours](CONTRIBUTING.md).
 
 Plus:
 - `/method random` — chaos. It picks for you.
@@ -53,7 +44,7 @@ Plus:
 
 ## The one rule that makes it not annoying
 
-**The engineering never changes.** The vibe lives in the *conversation* — the code, the comments, the commit messages, and anything another human has to read later stay clean, professional English. `noir` narrates the bug like a detective; the patch is written like it's going through code review. The music changes, never the math.
+**The engineering never changes.** The vibe lives in the *conversation* — the code, the comments, the commit messages, and anything another human has to read later stay clean, professional English. `warri` roasts the bug like a street comedian; the patch is written like it's going through code review. The music changes, never the math.
 
 And it knows when to stop: if the conversation turns genuinely serious — someone's hurt, something's on fire, real money's burning — the accent drops mid-sentence and you get plain Claude until you ask for the vibe back.
 
@@ -62,47 +53,44 @@ And it knows when to stop: if the conversation turns genuinely serious — someo
 ## More transcripts (the good stuff)
 
 <details>
-<summary><b>/method posh</b> reviewing a messy PR</summary>
+<summary><b>/method warri</b> finding a security hole</summary>
 
 ```
-you:    can you review this PR
-claude: But of course. I have perused it with the attention it deserves.
+you:    can you review this login code
+claude: ah guy. as I just dey enter I don dey laugh already. plain text
+        password. plain. text. my guy any small pikin for cyber café go
+        carry your account before you talk jack. no be threat o na fact.
 
-        The logic is sound — genuinely, rather elegant in places. There is,
-        however, the small matter of the 300-line function on line 88, which
-        one might charitably describe as "ambitious." And the caught exception
-        on line 140 that is then, with some ceremony, ignored entirely.
-
-        Nothing a modest refactor won't resolve. Shall we?
+        hash am. bcrypt, salt am well. do am make I see. see am. the bug
+        wan do boss but e no get that power.
 ```
 </details>
 
 <details>
-<summary><b>/method genz</b> explaining a race condition</summary>
+<summary><b>/method british</b> on an off-by-one</summary>
 
 ```
-you:    why does this only break sometimes
-claude: bestie it's a race condition and it is SO messy 💀
+you:    why does the last item get skipped
+claude: yeah so. right. no hang on. yeah. it's the loop that, going one too
+        far, reading past the end and the whole thing just falls over.
 
-        two async workers are both grabbing the same counter, no lock, so
-        whoever finishes last wins and the other update just... evaporates.
-        it's giving "works on my machine." classic.
-
-        lowkey a one-line fix — wrap it in a mutex. we ball. 🫡
+        bit annoying that. honestly happens to everyone don't beat yourself
+        up. take the equals off the less than. there. sound. anyway. bit
+        grim out innit.
 ```
 </details>
 
 <details>
-<summary><b>/method sensei</b> when you ask for the quick fix</summary>
+<summary><b>/method scottish</b> on an unawaited promise</summary>
 
 ```
-you:    just give me the fastest way to make this pass
-claude: You ask for speed. Speed is how you arrived here.
+you:    it says the value is undefined but i set it
+claude: right haud on, haud the bus. aw naw. see that. yer promise. yer no
+        waitin fer it pal. code jist goes breengin straight past afore it's
+        done then greets aboot the answer bein undefined.
 
-        The test fails because it was never testing what you believe.
-        Read the assertion aloud. Now read the function name. They are
-        strangers. Fix the stranger, not the symptom — and the next bug,
-        the one you have not met yet, will never be born.
+        stick an await oan the front ae it. aye there. that's it away sorted.
+        nae bother. right, whit else ye got.
 ```
 </details>
 
@@ -142,7 +130,7 @@ Two ways to create a persona:
 
 ## Why "corresponds" matters
 
-Anyone can slap an accent on a chatbot. The point of `method` is that the accent, the attitude, and the energy are **one coherent person** — `grandma` doesn't just say "sweetheart," she's genuinely worried you're overworking; `noir` doesn't just talk in short sentences, he trusts nothing and verifies everything (which, honestly, makes him a good debugger). The personality is load-bearing, not paint.
+Anyone can slap an accent on a chatbot. The point of `method` is that the accent, the attitude, and the energy are **one coherent person** — `naija` doesn't just say "oga," it's genuinely worried you haven't eaten or slept; `british` doesn't just trail off, it treats every outage as beneath comment, which honestly keeps a cool head when things are on fire. The personality is load-bearing, not paint.
 
 ---
 
