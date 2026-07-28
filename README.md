@@ -96,23 +96,34 @@ claude: right haud on, haud the bus. aw naw. see that. yer promise. yer no
 
 ---
 
-## Install
+## Quick start
 
-Claude Code loads skills from `~/.claude/skills/`. One command:
+**Requires:** [Claude Code](https://claude.com/claude-code). That's the only dependency.
 
 ```bash
-git clone https://github.com/Subomi-olagoke/method.git && \
-  mkdir -p ~/.claude/skills/method && \
-  cp method/SKILL.md ~/.claude/skills/method/
+# 1. grab it
+git clone https://github.com/Subomi-olagoke/method.git
+
+# 2. drop the skill into place
+mkdir -p ~/.claude/skills/method
+cp method/SKILL.md ~/.claude/skills/method/
 ```
 
-Then, in any Claude Code session:
+Now **restart Claude Code** so it picks up the new skill (skills load at
+startup). Then, in any session:
 
 ```
-/method random
+/method list      # see the five voices
+/method warri     # become one
+/method random    # let it pick for you
+/method custom a caffeinated founder who talks only in metaphors
+/method off       # back to plain Claude
 ```
 
-That's it. No dependencies, no config, no API keys. It's one Markdown file.
+To confirm it's live, run `/method list` — if you see the roster, you're in.
+
+That's the whole thing. One Markdown file, no packages, no config, no API
+keys. Nothing to break.
 
 ---
 
