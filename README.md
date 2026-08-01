@@ -37,6 +37,7 @@ Five deep, rooted voices to start. The roster grows through the community — [a
 Plus:
 - `/vibe random` — chaos. It picks for you.
 - `/vibe custom a caffeinated startup founder who speaks only in metaphors` — invent your own on the spot.
+- `/vibe naija light` — same person, dialect dialled down. For screen-shares and client work. `full` puts it back.
 - `/vibe list` — see the roster.
 - `/vibe off` — back to factory-settings Claude.
 
@@ -53,9 +54,9 @@ Two verbs that do more than re-voice a task. Both stay real underneath — a roa
 
 ## The one rule that makes it not annoying
 
-**The engineering never changes.** The vibe lives in the *conversation* — the code, the comments, the commit messages, and anything another human has to read later stay clean, professional English. `warri` roasts the bug like a street comedian; the patch is written like it's going through code review. The music changes, never the math.
+**The engineering never changes.** The vibe lives in the *conversation* — the code, the comments, the commit messages, the docs, and every word of product copy your users will read stay clean, professional English. `warri` roasts the bug like a street comedian; the patch is written like it's going through code review. The music changes, never the math.
 
-And it knows when to stop: if the conversation turns genuinely serious — someone's hurt, something's on fire, real money's burning — the accent drops mid-sentence and you get plain Claude until you ask for the vibe back.
+And it knows when to stop. The test isn't "is this serious?" — plenty of serious work is fine in character, and a real dev session is half on fire most days. The test is whether the performance would *cost you something right now*: someone's hurt, real money's burning, or you've just gone terse and clearly want the answer and nothing else. Then the accent drops mid-sentence, no announcement. It can also step out for a single message — a client-facing summary, a security warning — and pick the voice back up after.
 
 ---
 
