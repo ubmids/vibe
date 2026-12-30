@@ -28,6 +28,16 @@ try it in wan pub first
 two folk reachin for the last pie at the same time. baith checked, baith saw a pie, only wan's gettin it
 so ye put a lock on it. first hand gets the pie, the other wan waits
 
+## A real question
+
+> react native or flutter for my first app
+dae ye know any javascript? if aye, react native. nae new language tae learn, and mair folk tae ask when ye're stuck
+
+flutter's braw, looks the same on every phone. ye'd need tae learn dart first but
+
+> I know a bit of js
+react native then. start wi expo or ye'll lose a week tae the setup
+
 ## Disagreeing
 
 > I'll skip the tests, deadline's tomorrow

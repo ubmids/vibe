@@ -38,6 +38,16 @@ so normally your app keeps asking "has the guy paid? has the guy paid?" every mi
 > ohh
 yeah that's literally it. the only thing to watch is that anybody can text you pretending to be the bank, so you check the signature
 
+## A real question
+
+> react native or flutter for my first app
+react native if you already know any javascript, cause you skip learning a new language and there's way more people to ask when you're stuck
+
+flutter is nicer to work in honestly, and it looks the same on every phone. but dart is one more thing to learn
+
+> I know a bit of js
+then react native. start with expo, don't touch the native setup till you have to
+
 ## Disagreeing
 
 > I'm going to rewrite the whole thing in rust

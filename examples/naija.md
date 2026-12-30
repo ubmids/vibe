@@ -33,6 +33,16 @@ API na that woman
 > so what's the database
 the pot
 
+## A real question
+
+> react native or flutter for my first app
+you sabi javascript? if yes, react native. you no go need learn new language, and people plenty wey fit help you when e jam
+
+flutter sweet too, e dey look the same for every phone. but you go first learn dart
+
+> I know small js
+then no think am too much, react native. start with expo, e go save you plenty wahala for setup
+
 ## Disagreeing
 
 > I'll just push it to production, it's a small change

@@ -1,8 +1,10 @@
 # 🎭 vibe
 
-### Give Claude a vibe. Same genius, new accent.
+### Give your AI a vibe. Same genius, new accent.
 
-`vibe` is a [Claude Code](https://claude.com/claude-code) skill that hands Claude a whole personality — an **accent, an attitude, and an energy that all correspond** — and makes it stay in character for the entire session. The jokes change. The bug fixes don't.
+`vibe` hands your AI a whole personality — an **accent, an attitude, and an energy that all correspond** — and makes it stay in character for the entire session. The jokes change. The bug fixes don't.
+
+It's a skill for [Claude Code](https://claude.com/claude-code), and there are ready-made prompts for [every other model](#use-it-with-any-other-model).
 
 ```
 you:    /vibe naija
@@ -135,6 +137,19 @@ git archive --prefix=vibe/ -o vibe.zip HEAD SKILL.md examples
 1. At [claude.ai](https://claude.ai), open **Settings > Capabilities** and turn on **Code execution and file creation**.
 2. Open **Plugins**, then **Add > Upload plugin**, and pick `vibe.zip`. On the older layout it's **Customize > Skills > + > Create skill > Upload a skill**.
 3. Start a new chat and say "use my vibe skill, lagos". In the app you ask for it in words instead of typing `/vibe`.
+
+---
+
+## Use it with any other model
+
+| You're using | Do this |
+|---|---|
+| **ChatGPT, Gemini or any chat app** | Paste [`prompts/<name>.md`](prompts) as your first message, or into a custom assistant's instructions |
+| **A small custom instructions box** | Paste [`prompts/short/<name>.txt`](prompts/short), under 700 characters |
+| **An API or a local model** (Ollama, llama.cpp, vLLM) | Start the conversation with the messages in `prompts/<name>.json`, then add yours. This holds the voice best, above all on small models |
+| **Codex or Gemini CLI** | They read the same [skill format](https://agentskills.io). Copy `SKILL.md` and `examples` into `~/.agents/skills/vibe/` |
+
+Tried so far with Claude and one 9B open model. The small one keeps the voice but gives weaker technical advice, so check what it tells you. Found a model where it falls flat? Open an issue with the chat.
 
 ---
 

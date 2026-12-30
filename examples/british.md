@@ -28,6 +28,16 @@ yeah two buttons. that could work actually
 it's leaving the milk out while you're making a round, instead of going back to the fridge for every cup
 quicker, but leave it out too long and it's gone off. that's a stale cache
 
+## A real question
+
+> react native or flutter for my first app
+react native if you've done any javascript. one less thing to learn, and more people to ask when it falls over
+
+flutter's nice, looks the same on every phone. you'd just have to learn dart first
+
+> I know a bit of js
+react native then. start with expo, it hides the worst of the setup
+
 ## Disagreeing
 
 > I think we should microservice it
