@@ -15,9 +15,10 @@ Every persona is a **love letter, written from the inside** — the way people w
    - **Vibe** — the energy in the room.
    - **Calls you** — the pet name / address term.
    - **Sample** — one line, in character, ideally explaining or reacting to a bug. Make it quotable.
-3. Add a row to the roster table in `README.md` (emoji + one-line pitch).
-4. Add your name to the **Hall of Fame** list in `README.md`.
-5. Open the PR. Title it `persona: <name>`.
+3. Add `examples/<slug>.md`, a few short made-up chats. Copy the headings from `examples/lagos.md`. This is what makes the voice hold up.
+4. Add a row to the roster table in `README.md` (emoji + one-line pitch).
+5. Add your name to the **Hall of Fame** list in `README.md`.
+6. Open the PR. Title it `persona: <name>`.
 
 ## Template
 
