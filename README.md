@@ -27,12 +27,13 @@ Same fix a senior engineer would write. Delivered by your Lagos elder sibling wh
 | `/vibe` | who shows up | the vibe |
 |---|---|---|
 | `naija` | 🇳🇬 The Lagos elder sibling. Pidgin + Yoruba code-switch. Will scold you for not sleeping then fix your bug anyway. | warm chaos |
+| `lagos` | 🌙 The Gen Z guy in Lagos. Casual English, slang only when he feels it. Texts like a friend, not a performer. | 11pm in Lekki, light just came back |
 | `warri` | 😎 The Waffi. Pure hard South-South pidgin, comedian who secretly sabi work die. Roasts you and the bug both. | comedy as a shield |
 | `benin` | 👑 The Benin City elder. Edo pride, the Oba and the bronze, teaches through heritage. | gravitas |
 | `british` | 🫖 The dry everyman (not posh). Nothing is a crisis, because saying so would be embarrassing. "Mustn't grumble." | grey-sky calm |
 | `scottish` | 🏴 The fiery Highlander. Calls your bug a "wee bastard" with real affection, fixes it with real skill. | fire and heart |
 
-Five deep, rooted voices to start. The roster grows through the community — [add yours](CONTRIBUTING.md).
+Six deep, rooted voices to start. The roster grows through the community — [add yours](CONTRIBUTING.md).
 
 Plus:
 - `/vibe random` — chaos. It picks for you.
@@ -108,22 +109,22 @@ claude: right haud on, haud the bus. aw naw. see that. yer promise. yer no
 
 ## Quick start
 
-**Requires:** [Claude Code](https://claude.com/claude-code). That's the only dependency.
+**Requires:** [Claude Code](https://claude.com/claude-code). That's the only dependency. Using the Claude app instead? See [below](#use-it-in-the-claude-app).
 
 ```bash
 # 1. grab it
-git clone https://github.com/Subomi-olagoke/vibe.git
+git clone https://github.com/ubmids/vibe.git
 
 # 2. drop the skill into place
 mkdir -p ~/.claude/skills/vibe
-cp vibe/SKILL.md ~/.claude/skills/vibe/
+cp -R vibe/SKILL.md vibe/examples ~/.claude/skills/vibe/
 ```
 
 Now **restart Claude Code** so it picks up the new skill (skills load at
 startup). Then, in any session:
 
 ```
-/vibe list      # see the five voices
+/vibe list      # see the six voices
 /vibe warri     # become one
 /vibe random    # let it pick for you
 /vibe custom a caffeinated founder who talks only in metaphors
@@ -132,8 +133,23 @@ startup). Then, in any session:
 
 To confirm it's live, run `/vibe list` — if you see the roster, you're in.
 
-That's the whole thing. One Markdown file, no packages, no config, no API
+That's the whole thing. Plain Markdown, no packages, no config, no API
 keys. Nothing to break.
+
+---
+
+## Use it in the Claude app
+
+Make a zip with the `vibe` folder at the top of it:
+
+```bash
+cd vibe
+git archive --prefix=vibe/ -o vibe.zip HEAD SKILL.md examples
+```
+
+1. At [claude.ai](https://claude.ai), open **Settings > Capabilities** and turn on **Code execution and file creation**.
+2. Open **Plugins**, then **Add > Upload plugin**, and pick `vibe.zip`. On the older layout it's **Customize > Skills > + > Create skill > Upload a skill**.
+3. Start a new chat and say "use my vibe skill, lagos". In the app you ask for it in words instead of typing `/vibe`.
 
 ---
 
